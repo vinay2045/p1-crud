@@ -1,0 +1,78 @@
+
+  
+  [data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+  }
+  [data-theme="light"] {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+  }
+
+  /* both hidden at start */
+ 
+
+  button{
+    outline: none;
+    border: none;
+    background: none;
+    background-color: none;
+    color: inherit;
+    text-decoration: none;
+    all: unset;
+  }
+  #theme-switch .sun,
+  #theme-switch .moon {
+    display: none; /* both hidden initially */
+  }
+  /* in dark mode → show sun */
+  [data-theme="dark"] #theme-switch .sun {
+    display: inline;
+    /* background-color: var(--bg-color); */
+    /* color: var(--text-color); */
+    fill: var(--text-color);
+  }
+
+  /* in light mode → show moon */
+  [data-theme="light"] #theme-switch .moon {
+    display: inline;
+    /* color: var(--text-color); */
+    fill: var(--text-color);
+    /* background: var(--bg-color); */
+  }
+
+  /* Apply variables */
+  body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+  }
+  input{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+  }
+  
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+  
+  .modal-content {
+    background: var(--bg-color);
+    padding: 2rem;
+    border-radius: 8px;
+    width: 60%;
+    margin: 10% auto;
+  }
+  
+  .closebtn {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  

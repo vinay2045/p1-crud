@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <head>
+        <script>
+          (function() {
+            const savedTheme = localStorage.getItem("theme");
+            if (savedTheme) {
+              document.documentElement.setAttribute("data-theme", savedTheme);
+            } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+              document.documentElement.setAttribute("data-theme", "dark");
+            } else {
+              document.documentElement.setAttribute("data-theme", "light");
+            }
+          })();
+        </script>
+        <!-- your CSS link here -->
+      </head>
+      
+</head>
+<body>
+    <div class="container">
+
+        <button class="theme_toggle"></button>
+        <h1>helo</h1>
+    </div>
+    <script src="./1.js"></script>
+</body>
+</html>

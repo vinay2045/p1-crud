@@ -1,0 +1,48 @@
+:root{
+    --base-color :white;
+    --text-color : black;
+    --secondary-color:gray ;
+}
+
+.darkmode{
+    --base-color : black;
+    --text-color : white;
+    --secondary-color:red ;
+}
+button{
+    background: var(--base-color);
+}
+body{
+    background-color: var(--base-color);
+    color: var(--text-color);
+}
+.content{
+    background-color: var(--secondary-color);
+}
+
+#theme-switch{
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 20px;
+    right: 20px;
+}
+
+#theme-switch{
+    fill: var(--text-color);
+}
+
+#theme-switch svg:last-child{
+    display: none;
+}
+
+.darkmode #theme-switch svg:first-child{
+    display: none;
+}
+.darkmode #theme-switch svg:last-child{
+    display: block;
+}
